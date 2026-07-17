@@ -1,0 +1,9 @@
+# Core harness has ZERO runtime dependencies — pure standard library, so the
+# demo and CI run offline with no install step.
+#
+# Dev / CI only:
+pytest>=7.4
+#
+# Optional, only for the real LLM judge (EVAL_JUDGE=llm):
+#   openai>=1.0        # when OPENAI_API_KEY is set
+#   anthropic>=0.30    # when ANTHROPIC_API_KEY is set

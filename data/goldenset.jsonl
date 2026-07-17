@@ -1,0 +1,25 @@
+{"id": "g01", "raw": "2024-03-14 STARBUCKS #1234 SEATTLE WA $6.75", "date": "2024-03-14", "vendor": "STARBUCKS", "amount": "6.75", "category": "Meals"}
+{"id": "g02", "raw": "2024-03-15 WHOLE FOODS #55 AUSTIN TX $82.40", "date": "2024-03-15", "vendor": "WHOLE FOODS", "amount": "82.40", "category": "Groceries"}
+{"id": "g03", "raw": "2024-03-16 SHELL 09912 HOUSTON TX $48.10", "date": "2024-03-16", "vendor": "SHELL", "amount": "48.10", "category": "Transport"}
+{"id": "g04", "raw": "2024-03-17 UBER TRIP 4477 SF CA $23.90", "date": "2024-03-17", "vendor": "UBER TRIP", "amount": "23.90", "category": "Transport"}
+{"id": "g05", "raw": "2024-03-18 TARGET 00021 DALLAS TX $115.62", "date": "2024-03-18", "vendor": "TARGET", "amount": "115.62", "category": "Groceries"}
+{"id": "g06", "raw": "2024-03-19 AMAZON 11477 SEATTLE WA $250.00", "date": "2024-03-19", "vendor": "AMAZON", "amount": "250.00", "category": "Supplies"}
+{"id": "g07", "raw": "2024-03-20 MARRIOTT 8817 CHICAGO IL $410.19", "date": "2024-03-20", "vendor": "MARRIOTT", "amount": "410.19", "category": "Travel"}
+{"id": "g08", "raw": "2024-03-21 COMCAST 0932 PORTLAND OR $90.00", "date": "2024-03-21", "vendor": "COMCAST", "amount": "90.00", "category": "Utilities"}
+{"id": "g09", "raw": "2024-03-22 DELTA AIR 2200 ATLANTA GA $560.00", "date": "2024-03-22", "vendor": "DELTA AIR", "amount": "560.00", "category": "Travel"}
+{"id": "g10", "raw": "2024-03-23 WALMART 02914 RENO NV $1,250.00", "date": "2024-03-23", "vendor": "WALMART", "amount": "1250.00", "category": "Groceries"}
+{"id": "g11", "raw": "2024-03-24 AMAZON $23.10", "date": "2024-03-24", "vendor": "AMAZON", "amount": "23.10", "category": "Supplies"}
+{"id": "g12", "raw": "2024-03-25 LYFT RIDE $18.44", "date": "2024-03-25", "vendor": "LYFT RIDE", "amount": "18.44", "category": "Transport"}
+{"id": "g13", "raw": "2024-03-26 PEETS COFFEE $5.25", "date": "2024-03-26", "vendor": "PEETS COFFEE", "amount": "5.25", "category": "Meals"}
+{"id": "g14", "raw": "2024-03-27 TRADER JOES $61.03", "date": "2024-03-27", "vendor": "TRADER JOES", "amount": "61.03", "category": "Groceries"}
+{"id": "g15", "raw": "2024-03-28 CHEVRON $52.77", "date": "2024-03-28", "vendor": "CHEVRON", "amount": "52.77", "category": "Transport"}
+{"id": "g16", "raw": "2024-03-29 BEST BUY $340.55", "date": "2024-03-29", "vendor": "BEST BUY", "amount": "340.55", "category": "Supplies"}
+{"id": "g17", "raw": "2024-03-30 UNITED AIRLINES $299.00", "date": "2024-03-30", "vendor": "UNITED AIRLINES", "amount": "299.00", "category": "Travel"}
+{"id": "g18", "raw": "2024-03-31 HILTON HOTEL $220.00", "date": "2024-03-31", "vendor": "HILTON HOTEL", "amount": "220.00", "category": "Travel"}
+{"id": "g19", "raw": "2024-04-01 SAFEWAY $73.19", "date": "2024-04-01", "vendor": "SAFEWAY", "amount": "73.19", "category": "Groceries"}
+{"id": "g20", "raw": "2024-04-02 DUNKIN $4.10", "date": "2024-04-02", "vendor": "DUNKIN", "amount": "4.10", "category": "Meals"}
+{"id": "g21", "raw": "2024-04-03 STARBUCKS #0087 PORTLAND OR $9.85", "date": "2024-04-03", "vendor": "STARBUCKS", "amount": "9.85", "category": "Meals"}
+{"id": "g22", "raw": "2024-04-04 SAFEWAY 1180 SEATTLE WA $54.20", "date": "2024-04-04", "vendor": "SAFEWAY", "amount": "54.20", "category": "Groceries"}
+{"id": "g23", "raw": "2024-04-05 UBER $31.00", "date": "2024-04-05", "vendor": "UBER", "amount": "31.00", "category": "Transport"}
+{"id": "g24", "raw": "2024-04-06 SHELL $40.00", "date": "2024-04-06", "vendor": "SHELL", "amount": "40.00", "category": "Transport"}
+{"id": "g25", "raw": "2024-04-07 TARGET 00485 AUSTIN TX $210.75", "date": "2024-04-07", "vendor": "TARGET", "amount": "210.75", "category": "Groceries"}

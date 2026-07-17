@@ -1,0 +1,10 @@
+{"candidate": "Dining", "reference": "Meals", "should_match": true}
+{"candidate": "Grocery", "reference": "Groceries", "should_match": true}
+{"candidate": "Commute", "reference": "Transport", "should_match": true}
+{"candidate": "Office Supplies", "reference": "Supplies", "should_match": true}
+{"candidate": "Trips", "reference": "Travel", "should_match": true}
+{"candidate": "Bills", "reference": "Utilities", "should_match": true}
+{"candidate": "Trips", "reference": "Meals", "should_match": false}
+{"candidate": "Grocery", "reference": "Transport", "should_match": false}
+{"candidate": "Uncategorized", "reference": "Other", "should_match": true}
+{"candidate": "Java", "reference": "Meals", "should_match": true}

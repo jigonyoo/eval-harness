@@ -1,0 +1,9 @@
+# `docker compose up` -> scores the fixed pipeline against the golden set and
+# prints the scorecard. No API key, no network. Exit code reflects the gate.
+services:
+  eval:
+    build: .
+    container_name: eval-harness
+    # To reproduce the shipped bug instead, run:
+    #   docker compose run --rm eval --buggy
+    command: ["--threshold", "0.90"]
