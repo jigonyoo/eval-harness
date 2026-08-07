@@ -24,6 +24,16 @@ jobs:
           else
             echo "ok: buggy pipeline correctly fails the gate"
           fi
+      - name: Docker image builds, and the gate behaves the same inside it
+        run: |
+          docker build -t eval-harness:ci .
+          echo "--- fixed pipeline must PASS inside the image (exit 0) ---"
+          docker run --rm --network none eval-harness:ci --threshold 0.90
+          echo "--- buggy pipeline must be BLOCKED inside the image (non-zero) ---"
+          if docker run --rm --network none eval-harness:ci --buggy --threshold 0.90; then
+            echo "FAIL: the gate passed a fixture it must block"; exit 1
+          fi
+          echo "OK: image builds, runs with no network, and both gate outcomes hold"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

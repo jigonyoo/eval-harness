@@ -1,5 +1,7 @@
 # eval-harness
 
+[![CI](https://github.com/jigonyoo/eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/jigonyoo/eval-harness/actions/workflows/ci.yml)
+
 **Golden-set regression testing for LLM & extraction pipelines.** Catches quality drops *before* they ship, with an LLM-as-judge for the fields where exact match is unfair, and a CI gate that fails the build when accuracy regresses.
 
 > Runs offline. `docker compose up` needs **no API key and no network** — the demo, tests, and CI are fully reproducible.
